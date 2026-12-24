@@ -8,6 +8,7 @@
     "README.md",
     "LICENSE"
   ],
+  "style": "dist/iranian-general-icons.css",
   "scripts": {
     "build": "node scripts/build.mjs",
     "prepack": "npm run build"
@@ -16,7 +17,21 @@
     "type": "git",
     "url": "git+https://github.com/4xmen/iranian-general-icons.git"
   },
-  "keywords": [],
+  "keywords": [
+    "iran",
+    "iranian",
+    "icons",
+    "icon-font",
+    "font",
+    "svg",
+    "persian",
+    "brands",
+    "bale",
+    "eitaa",
+    "rubika",
+    "igap",
+    "sorush"
+  ],
   "author": "A1Gard",
   "license": "MIT",
   "bugs": {

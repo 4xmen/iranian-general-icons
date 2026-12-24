@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iranian General Icons — Search example</title>
+  <link rel="stylesheet" href="../dist/iranian-general-icons.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #5c6672;
+      --border: #dde2e8;
+      --accent: #0f766e;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12161b;
+        --card: #1c222a;
+        --text: #e8edf2;
+        --muted: #9aa6b2;
+        --border: #2c3540;
+        --accent: #2dd4bf;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main { max-width: 960px; margin: 0 auto; }
+    h1 { font-size: 1.4rem; margin: 0 0 16px; }
+    .search {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .search input {
+      width: 100%;
+      padding: 12px 14px;
+      font: inherit;
+      font-size: 1rem;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      outline: none;
+    }
+    .search input:focus { border-color: var(--accent); }
+    .hint { font-size: 0.85rem; color: var(--muted); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-align: center;
+    }
+    .card i { font-size: 40px; line-height: 1; color: var(--accent); }
+    .card .label { font-size: 0.9rem; font-weight: 600; }
+    .card .class { font-size: 0.75rem; color: var(--muted); direction: ltr; }
+    .card .persian { font-size: 0.8rem; color: var(--muted); }
+    .empty { color: var(--muted); padding: 24px 0; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Iranian General Icons — Search example</h1>
+
+    <div class="search">
+      <input id="query" type="search" placeholder="Search… / جستجو کنید…  e.g. bale or بله" autocomplete="off">
+      <div class="hint">Matches English names, Persian names (بله، ایتا، آیگپ، روبیکا، سروش پلاس), tags and class names.</div>
+    </div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <p id="empty" class="empty" hidden>No icons found. / آیکونی پیدا نشد.</p>
+  </main>
+
+  <script>
+    // Normalize Persian/Arabic input so "ي" and "ك" match "ی" and "ک".
+    function normalize(value) {
+      return value
+        .toLowerCase()
+        .replace(/ي/g, 'ی')
+        .replace(/ك/g, 'ک')
+        .replace(/\u200c/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function variantClass(iconName, variantName) {
+      return variantName === 'regular' ? `igi-${iconName}` : `igi-${iconName}-${variantName}`;
+    }
+
+    const grid = document.getElementById('grid');
+    const empty = document.getElementById('empty');
+    const input = document.getElementById('query');
+    let icons = [];
+
+    function render() {
+      const terms = normalize(input.value).split(' ').filter(Boolean);
+      const matches = icons.filter((item) => {
+        const haystack = item.searchText;
+        return terms.every((term) => haystack.includes(term));
+      });
+
+      grid.innerHTML = matches.map((item) => {
+        const persian = item.icon.tags.filter((tag) => /[\u0600-\u06FF]/.test(tag)).join(' · ');
+        return `
+          <div class="card">
+            ${item.variants.map((v) => `<i class="${v.className}" aria-hidden="true"></i>`).join('')}
+            <div class="label">${item.icon.label}</div>
+            <div class="persian">${persian}</div>
+            <div class="class">${item.variants.map((v) => v.className).join(' ')}</div>
+          </div>
+        `;
+      }).join('');
+
+      empty.hidden = matches.length > 0;
+    }
+
+    input.addEventListener('input', render);
+
+    fetch('../dist/icons.json')
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        icons = Object.entries(data.icons).map(([name, icon]) => {
+          const variants = Object.entries(icon.variants).map(([variantName, variant]) => {
+            const aliases = Object.values(variant.aliases ?? {}).flat();
+            return {
+              className: variantClass(name, variantName),
+              aliases,
+            };
+          });
+          const parts = [
+            name,
+            icon.label,
+            icon.category,
+            ...(icon.tags ?? []),
+            ...variants.flatMap((v) => [v.className, ...v.aliases]),
+          ];
+          return { name, icon, variants, searchText: normalize(parts.join(' ')) };
+        });
+        render();
+      })
+      .catch((error) => {
+        empty.hidden = false;
+        empty.textContent = `Could not load ../dist/icons.json (${error.message}). Serve the project folder over HTTP, e.g. "npx serve .".`;
+      });
+  </script>
+</body>
+</html>

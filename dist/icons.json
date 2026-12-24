@@ -1,0 +1,275 @@
+{
+  "name": "iranian-general-icons",
+  "version": "0.1.0",
+  "description": "An icon font for Iranian brands and digital services.",
+  "license": "MIT",
+  "generatedBy": "OpenAI",
+  "font": {
+    "family": "IranianGeneralIcons",
+    "fileName": "iranian-general-icons"
+  },
+  "defaults": {
+    "cssPrefix": "igi"
+  },
+  "icons": {
+    "bale": {
+      "label": "Bale",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication",
+        "بله",
+        "پیام‌رسان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bale.svg",
+          "codepoint": "U+E001",
+          "aliases": {
+            "native": [
+              "igi-bale"
+            ],
+            "remix": [
+              "ri-bale-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bale"
+            ],
+            "bootstrap": [
+              "bi bi-bale"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bale-bold.svg",
+          "codepoint": "U+E002",
+          "aliases": {
+            "native": [
+              "igi-bale-bold"
+            ],
+            "remix": [
+              "ri-bale-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bale-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bale-bold"
+            ]
+          }
+        }
+      }
+    },
+    "eitaa": {
+      "label": "Eitaa",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication",
+        "ایتا",
+        "پیام‌رسان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "eitaa.svg",
+          "codepoint": "U+E003",
+          "aliases": {
+            "native": [
+              "igi-eitaa"
+            ],
+            "remix": [
+              "ri-eitaa-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-eitaa"
+            ],
+            "bootstrap": [
+              "bi bi-eitaa"
+            ]
+          }
+        },
+        "bold": {
+          "source": "eitaa-bold.svg",
+          "codepoint": "U+E004",
+          "aliases": {
+            "native": [
+              "igi-eitaa-bold"
+            ],
+            "remix": [
+              "ri-eitaa-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-eitaa-bold"
+            ],
+            "bootstrap": [
+              "bi bi-eitaa-bold"
+            ]
+          }
+        }
+      }
+    },
+    "igap": {
+      "label": "iGap",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication",
+        "آیگپ",
+        "پیام‌رسان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "igap.svg",
+          "codepoint": "U+E005",
+          "aliases": {
+            "native": [
+              "igi-igap"
+            ],
+            "remix": [
+              "ri-igap-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-igap"
+            ],
+            "bootstrap": [
+              "bi bi-igap"
+            ]
+          }
+        },
+        "bold": {
+          "source": "igap-bold.svg",
+          "codepoint": "U+E006",
+          "aliases": {
+            "native": [
+              "igi-igap-bold"
+            ],
+            "remix": [
+              "ri-igap-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-igap-bold"
+            ],
+            "bootstrap": [
+              "bi bi-igap-bold"
+            ]
+          }
+        }
+      }
+    },
+    "rubika": {
+      "label": "Rubika",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication",
+        "روبیکا",
+        "پیام‌رسان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "rubika.svg",
+          "codepoint": "U+E007",
+          "aliases": {
+            "native": [
+              "igi-rubika"
+            ],
+            "remix": [
+              "ri-rubika-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-rubika"
+            ],
+            "bootstrap": [
+              "bi bi-rubika"
+            ]
+          }
+        },
+        "bold": {
+          "source": "rubika-bold.svg",
+          "codepoint": "U+E008",
+          "aliases": {
+            "native": [
+              "igi-rubika-bold"
+            ],
+            "remix": [
+              "ri-rubika-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-rubika-bold"
+            ],
+            "bootstrap": [
+              "bi bi-rubika-bold"
+            ]
+          }
+        }
+      }
+    },
+    "sorush-plus": {
+      "label": "Soroush Plus",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication",
+        "سروش",
+        "سروش پلاس",
+        "پیام‌رسان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "sorush-plus.svg",
+          "codepoint": "U+E009",
+          "aliases": {
+            "native": [
+              "igi-sorush-plus"
+            ],
+            "remix": [
+              "ri-sorush-plus-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-sorush-plus"
+            ],
+            "bootstrap": [
+              "bi bi-sorush-plus"
+            ]
+          }
+        },
+        "bold": {
+          "source": "sorush-plus-bold.svg",
+          "codepoint": "U+E00A",
+          "aliases": {
+            "native": [
+              "igi-sorush-plus-bold"
+            ],
+            "remix": [
+              "ri-sorush-plus-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-sorush-plus-bold"
+            ],
+            "bootstrap": [
+              "bi bi-sorush-plus-bold"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "qualityGoals": [
+    "deterministic",
+    "machine-readable",
+    "consistent",
+    "extensible",
+    "backward-compatible",
+    "suitable-for-ai-agent-consumption"
+  ]
+}

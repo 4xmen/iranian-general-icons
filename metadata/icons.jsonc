@@ -22,7 +22,9 @@
         "iran",
         "messenger",
         "chat",
-        "communication"
+        "communication",
+        "بله",
+        "پیام‌رسان"
       ],
       // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
       "variants": {
@@ -71,7 +73,9 @@
         "iran",
         "messenger",
         "chat",
-        "communication"
+        "communication",
+        "ایتا",
+        "پیام‌رسان"
       ],
       // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
       "variants": {
@@ -120,7 +124,9 @@
         "iran",
         "messenger",
         "chat",
-        "communication"
+        "communication",
+        "آیگپ",
+        "پیام‌رسان"
       ],
       // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
       "variants": {
@@ -169,7 +175,9 @@
         "iran",
         "messenger",
         "chat",
-        "communication"
+        "communication",
+        "روبیکا",
+        "پیام‌رسان"
       ],
       // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
       "variants": {
@@ -218,7 +226,10 @@
         "iran",
         "messenger",
         "chat",
-        "communication"
+        "communication",
+        "سروش",
+        "سروش پلاس",
+        "پیام‌رسان"
       ],
       // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
       "variants": {
