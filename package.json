@@ -2,9 +2,15 @@
   "name": "iranian-general-icons",
   "version": "1.0.0",
   "description": "Iranian brands and services icon library",
-  "main": "scripts/build.mjs",
+  "type": "module",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build"
   },
   "repository": {
     "type": "git",
@@ -13,13 +19,15 @@
   "keywords": [],
   "author": "A1Gard",
   "license": "MIT",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/4xmen/iranian-general-icons/issues"
   },
   "homepage": "https://github.com/4xmen/iranian-general-icons#readme",
   "devDependencies": {
+    "ajv": "^8.17.1",
     "fantasticon": "4.1.0",
-    "svgo": "^4.1.0"
-  }
+    "jsonc-parser": "^3.3.1",
+    "svgo": "^4.0.0"
+  },
+  "engines": { "node": ">=20" }
 }

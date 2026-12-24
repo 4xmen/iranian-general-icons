@@ -1,0 +1,168 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Iranian General Icons metadata",
+  "description": "Schema for the project's JSONC source-of-truth metadata.",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "license",
+    "generatedBy",
+    "font",
+    "defaults",
+    "icons"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "const": "iranian-general-icons"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+"
+    },
+    "description": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generatedBy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "font": {
+      "type": "object",
+      "required": [
+        "family",
+        "fileName"
+      ],
+      "properties": {
+        "family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fileName": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "defaults": {
+      "type": "object",
+      "required": [
+        "cssPrefix"
+      ],
+      "properties": {
+        "cssPrefix": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "icons": {
+      "type": "object",
+      "minProperties": 1,
+      "patternProperties": {
+        "^[a-z0-9]+(?:-[a-z0-9]+)*$": {
+          "type": "object",
+          "required": [
+            "label",
+            "category",
+            "variants"
+          ],
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tags": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "variants": {
+              "type": "object",
+              "minProperties": 1,
+              "patternProperties": {
+                "^[a-z][a-z0-9-]*$": {
+                  "type": "object",
+                  "required": [
+                    "source",
+                    "codepoint"
+                  ],
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "pattern": "^[^/\\\\]+\\.svg$"
+                    },
+                    "codepoint": {
+                      "type": "string",
+                      "pattern": "^(?:[eE][0-9a-fA-F]{3}|[fF][0-8][0-9a-fA-F]{2})$"
+                    },
+                    "aliases": {
+                      "type": "object",
+                      "properties": {
+                        "native": {
+                          "$ref": "#/definitions/classAliases"
+                        },
+                        "remix": {
+                          "$ref": "#/definitions/classAliases"
+                        },
+                        "fontawesome": {
+                          "$ref": "#/definitions/classAliases"
+                        },
+                        "bootstrap": {
+                          "$ref": "#/definitions/classAliases"
+                        },
+                        "simpleicons": {
+                          "$ref": "#/definitions/classAliases"
+                        }
+                      },
+                      "additionalProperties": {
+                        "$ref": "#/definitions/classAliases"
+                      }
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "qualityGoals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    }
+  },
+  "definitions": {
+    "classAliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z_][a-zA-Z0-9_-]*(?: [a-zA-Z_][a-zA-Z0-9_-]*)*$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}

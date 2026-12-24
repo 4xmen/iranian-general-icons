@@ -1,0 +1,272 @@
+{
+  // JSONC is the editable source of truth; dist/icons.json is generated from it.
+  "$schema": "./icons.schema.json",
+  "name": "iranian-general-icons",
+  "version": "0.1.0",
+  "description": "An icon font for Iranian brands and digital services.",
+  "license": "MIT",
+  "generatedBy": "OpenAI", // Build and metadata scaffold generated with OpenAI assistance.
+  // Compatibility aliases imitate familiar class APIs; they are not official integrations.
+  "font": {
+    "family": "IranianGeneralIcons",
+    "fileName": "iranian-general-icons"
+  },
+  "defaults": {
+    "cssPrefix": "igi"
+  },
+  "icons": {
+    "bale": {
+      "label": "Bale",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bale.svg",
+          "codepoint": "e001",
+          "aliases": {
+            "native": [
+              "igi-bale"
+            ],
+            "remix": [
+              "ri-bale-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bale"
+            ],
+            "bootstrap": [
+              "bi bi-bale"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bale-bold.svg",
+          "codepoint": "e002",
+          "aliases": {
+            "native": [
+              "igi-bale-bold"
+            ],
+            "remix": [
+              "ri-bale-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bale-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bale-bold"
+            ]
+          }
+        }
+      }
+    },
+    "eitaa": {
+      "label": "Eitaa",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "eitaa.svg",
+          "codepoint": "e003",
+          "aliases": {
+            "native": [
+              "igi-eitaa"
+            ],
+            "remix": [
+              "ri-eitaa-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-eitaa"
+            ],
+            "bootstrap": [
+              "bi bi-eitaa"
+            ]
+          }
+        },
+        "bold": {
+          "source": "eitaa-bold.svg",
+          "codepoint": "e004",
+          "aliases": {
+            "native": [
+              "igi-eitaa-bold"
+            ],
+            "remix": [
+              "ri-eitaa-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-eitaa-bold"
+            ],
+            "bootstrap": [
+              "bi bi-eitaa-bold"
+            ]
+          }
+        }
+      }
+    },
+    "igap": {
+      "label": "iGap",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "igap.svg",
+          "codepoint": "e005",
+          "aliases": {
+            "native": [
+              "igi-igap"
+            ],
+            "remix": [
+              "ri-igap-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-igap"
+            ],
+            "bootstrap": [
+              "bi bi-igap"
+            ]
+          }
+        },
+        "bold": {
+          "source": "igap-bold.svg",
+          "codepoint": "e006",
+          "aliases": {
+            "native": [
+              "igi-igap-bold"
+            ],
+            "remix": [
+              "ri-igap-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-igap-bold"
+            ],
+            "bootstrap": [
+              "bi bi-igap-bold"
+            ]
+          }
+        }
+      }
+    },
+    "rubika": {
+      "label": "Rubika",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "rubika.svg",
+          "codepoint": "e007",
+          "aliases": {
+            "native": [
+              "igi-rubika"
+            ],
+            "remix": [
+              "ri-rubika-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-rubika"
+            ],
+            "bootstrap": [
+              "bi bi-rubika"
+            ]
+          }
+        },
+        "bold": {
+          "source": "rubika-bold.svg",
+          "codepoint": "e008",
+          "aliases": {
+            "native": [
+              "igi-rubika-bold"
+            ],
+            "remix": [
+              "ri-rubika-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-rubika-bold"
+            ],
+            "bootstrap": [
+              "bi bi-rubika-bold"
+            ]
+          }
+        }
+      }
+    },
+    "sorush-plus": {
+      "label": "Soroush Plus",
+      "category": "messenger",
+      "tags": [
+        "iran",
+        "messenger",
+        "chat",
+        "communication"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "sorush-plus.svg",
+          "codepoint": "e009",
+          "aliases": {
+            "native": [
+              "igi-sorush-plus"
+            ],
+            "remix": [
+              "ri-sorush-plus-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-sorush-plus"
+            ],
+            "bootstrap": [
+              "bi bi-sorush-plus"
+            ]
+          }
+        },
+        "bold": {
+          "source": "sorush-plus-bold.svg",
+          "codepoint": "e00a",
+          "aliases": {
+            "native": [
+              "igi-sorush-plus-bold"
+            ],
+            "remix": [
+              "ri-sorush-plus-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-sorush-plus-bold"
+            ],
+            "bootstrap": [
+              "bi bi-sorush-plus-bold"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "qualityGoals": [
+    "deterministic",
+    "machine-readable",
+    "consistent",
+    "extensible",
+    "backward-compatible",
+    "suitable-for-ai-agent-consumption"
+  ]
+}

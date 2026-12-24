@@ -1,221 +1,168 @@
+import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { mkdtemp, mkdir, readFile, rm, writeFile, copyFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse, printParseErrorCode } from 'jsonc-parser';
+import Ajv from 'ajv';
+import { optimize } from 'svgo';
+import { generateFonts } from 'fantasticon';
 
-import {
-    readdir,
-    mkdir,
-    rm,
-    readFile,
-    writeFile
-} from "node:fs/promises";
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const iconsDir = path.join(root, 'icons');
+const metadataPath = path.join(root, 'metadata', 'icons.jsonc');
+const schemaPath = path.join(root, 'metadata', 'icons.schema.json');
+const distDir = path.join(root, 'dist');
 
-import { join, resolve, basename } from "node:path";
-import { spawn } from "node:child_process";
-
-import { optimize } from "svgo";
-import { generateFonts } from "fantasticon";
-
-// ----------------------------------
-// Configuration
-// ----------------------------------
-
-const ROOT = process.cwd();
-
-const ICONS_DIR = resolve(ROOT, "icons");
-const TEMP_DIR = resolve(ROOT, ".tmp/icons");
-const DIST_DIR = resolve(ROOT, "dist");
-
-const FONT_NAME = "iranian-general-icons";
-const FONT_FAMILY = "IranianGeneralIcons";
-
-// Stable Unicode codepoints
-const CODEPOINTS = {
-    "bale": 0xe001,
-    "bale-bold": 0xe002,
-
-    "eitaa": 0xe003,
-    "eitaa-bold": 0xe004,
-
-    "igap": 0xe005,
-    "igap-bold": 0xe006,
-
-    "rubika": 0xe007,
-    "rubika-bold": 0xe008,
-
-    "sorush-plus": 0xe009,
-    "sorush-plus-bold": 0xe00a
-};
-
-// ----------------------------------
-// Helpers
-// ----------------------------------
-
-function run(command, args) {
-    return new Promise((resolve, reject) => {
-        const child = spawn(command, args, {
-            stdio: "inherit"
-        });
-
-        child.on("error", reject);
-
-        child.on("close", code => {
-            if (code === 0) resolve();
-            else reject(
-                new Error(`${command} exited with code ${code}`)
-            );
-        });
-    });
+function fail(message) {
+  console.error(`\nBuild error: ${message}`);
+  process.exit(1);
 }
 
-// ----------------------------------
-// Main Build
-// ----------------------------------
+// An alias may contain multiple class tokens, e.g. 'fa-brands fa-bale'.
+// Emit a compound selector so the familiar HTML class API keeps working.
+function aliasSelector(alias) {
+  const tokens = alias.trim().split(/\s+/);
+  return `${tokens.map((token) => `.${token}`).join('')}::before`;
+}
 
-async function build() {
-    console.log("\n🚀 Building Iranian General Icons...\n");
+function parseJsonc(source, file) {
+  const errors = [];
+  const value = parse(source, errors, { allowTrailingComma: false, disallowComments: false });
+  if (errors.length) {
+    const details = errors.map((e) => `${printParseErrorCode(e.error)} at offset ${e.offset}`).join('\n');
+    fail(`Invalid JSONC in ${path.relative(root, file)}:\n${details}`);
+  }
+  return value;
+}
 
-    await rm(TEMP_DIR, {
-        recursive: true,
-        force: true
-    });
+const metadata = parseJsonc(await readFile(metadataPath, 'utf8'), metadataPath);
+const schema = JSON.parse(await readFile(schemaPath, 'utf8'));
+const ajv = new Ajv({ allErrors: true, strict: false });
+const valid = ajv.validate(schema, metadata);
+if (!valid) fail(`Metadata does not match schema:\n${ajv.errorsText(ajv.errors, { separator: '\n' })}`);
 
-    await mkdir(TEMP_DIR, { recursive: true });
-    await mkdir(DIST_DIR, { recursive: true });
+const glyphs = [];
+const seenCodepoints = new Set();
+const seenSources = new Set();
+const seenClasses = new Set();
+for (const [iconName, icon] of Object.entries(metadata.icons)) {
+  for (const [variantName, variant] of Object.entries(icon.variants)) {
+    const source = variant.source;
+    if (path.basename(source) !== source) fail(`Source must be a filename inside icons/: ${source}`);
+    if (seenSources.has(source)) fail(`SVG source is referenced more than once: ${source}`);
+    seenSources.add(source);
+    const sourcePath = path.join(iconsDir, source);
+    if (!existsSync(sourcePath)) fail(`Missing SVG source: icons/${source}`);
 
-    // 1. Read SVG files
-    const files = (await readdir(ICONS_DIR))
-        .filter(file => file.toLowerCase().endsWith(".svg"))
-        .sort();
+    const codepoint = Number.parseInt(variant.codepoint, 16);
+    if (codepoint < 0xe000 || codepoint > 0xf8ff) fail(`Codepoint for ${iconName}/${variantName} is outside the BMP Private Use Area: ${variant.codepoint}`);
+    if (seenCodepoints.has(codepoint)) fail(`Duplicate codepoint U+${codepoint.toString(16).toUpperCase()}`);
+    seenCodepoints.add(codepoint);
 
-    if (!files.length) {
-        throw new Error("No SVG files found!");
+    const glyphName = variantName === 'regular' ? iconName : `${iconName}-${variantName}`;
+    const aliases = Object.values(variant.aliases ?? {}).flat();
+    for (const className of aliases) {
+      if (seenClasses.has(className)) fail(`Duplicate CSS alias: ${className}`);
+      seenClasses.add(className);
+    }
+    glyphs.push({ iconName, variantName, glyphName, source, codepoint, aliases, icon });
+  }
+}
+
+const tempDir = await mkdtemp(path.join(tmpdir(), 'igi-build-'));
+const preparedDir = path.join(tempDir, 'icons');
+await mkdir(preparedDir, { recursive: true });
+
+try {
+  for (const glyph of glyphs) {
+    const sourcePath = path.join(iconsDir, glyph.source);
+    const rawSvg = await readFile(sourcePath, 'utf8');
+    const preparedPath = path.join(preparedDir, `${glyph.glyphName}.svg`);
+    let svgForOptimization = rawSvg;
+
+    // Convert strokes only in the temporary build copy; originals remain untouched.
+    if (/\bstroke\s*=\s*["'](?!none)[^"']+["']|\bstroke\s*:\s*(?!none(?:[;\s]|$))[^;"']+/i.test(rawSvg)) {
+      try {
+        execFileSync('inkscape', [
+          sourcePath,
+          '--actions=select-all:all;object-stroke-to-path',
+          '--export-plain-svg',
+          `--export-filename=${preparedPath}`
+        ], { stdio: 'pipe' });
+        svgForOptimization = await readFile(preparedPath, 'utf8');
+      } catch (error) {
+        fail(`Stroke conversion failed for ${glyph.source}. Install Inkscape and ensure its CLI is available. ${error.message}`);
+      }
     }
 
-    // Check codepoint assignments
-    for (const file of files) {
-        const name = basename(file, ".svg");
-
-        if (!(name in CODEPOINTS)) {
-            throw new Error(
-                `Missing Unicode codepoint for: ${name}`
-            );
-        }
-    }
-
-    console.log(`📦 Found ${files.length} SVG files`);
-
-    // 2. Inkscape + SVGO
-    for (const file of files) {
-        const input = join(ICONS_DIR, file);
-        const output = join(TEMP_DIR, file);
-
-        console.log(`⚙️ Processing ${file}`);
-
-        // Convert strokes to filled paths
-        await run(
-            process.env.INKSCAPE || "inkscape",
-            [
-                input,
-                "--actions=select-all:all;object-stroke-to-path",
-                "--export-plain-svg",
-                `--export-filename=${output}`
-            ]
-        );
-
-        // Optimize SVG
-        const svg = await readFile(output, "utf8");
-
-        const result = optimize(svg, {
-            path: output,
-            multipass: true,
-            plugins: [
-                {
-                    name: "preset-default",
-                    params: {
-                        overrides: {
-                            removeViewBox: false
-                        }
-                    }
-                }
-            ]
-        });
-
-        await writeFile(output, result.data);
-    }
-
-    // 3. Generate icon fonts
-    console.log("\n🔤 Generating fonts...\n");
-
-    await generateFonts({
-        inputDir: TEMP_DIR,
-        outputDir: DIST_DIR,
-
-        name: FONT_NAME,
-
-        fontTypes: [
-            "woff2",
-            "woff",
-            "ttf"
-        ],
-
-        assetTypes: [
-            "json"
-        ],
-
-        codepoints: CODEPOINTS,
-
-        fontHeight: 1000,
-        normalize: false,
-
-        prefix: "igi",
-        tag: "i",
-
-        fontsUrl: "./"
+    const optimized = optimize(svgForOptimization, {
+      path: preparedPath,
+      multipass: true,
+      plugins: [
+        { name: 'preset-default', params: { overrides: { removeViewBox: false } } },
+        'removeDimensions'
+      ]
     });
+    if (optimized.error) fail(`SVGO failed for ${glyph.source}: ${optimized.error}`);
+    await writeFile(preparedPath, optimized.data, 'utf8');
+  }
 
-    // 4. Generate custom CSS
-    const iconClasses = Object.entries(CODEPOINTS)
-        .map(([name, codepoint]) => {
-            return `.igi-${name}::before {
-  content: "\\${codepoint.toString(16)}";
-}`;
-        })
-        .join("\n\n");
+  await rm(distDir, { recursive: true, force: true });
+  await mkdir(distDir, { recursive: true });
+  const codepoints = Object.fromEntries(glyphs.map((g) => [g.glyphName, g.codepoint]));
 
-    const css = `
-@font-face {
-  font-family: "${FONT_FAMILY}";
-  src: url("./${FONT_NAME}.woff2") format("woff2"),
-       url("./${FONT_NAME}.woff") format("woff"),
-       url("./${FONT_NAME}.ttf") format("truetype");
+  await generateFonts({
+    inputDir: preparedDir,
+    outputDir: distDir,
+    name: metadata.font.fileName,
+    fontTypes: ['woff2', 'woff', 'ttf'],
+    assetTypes: [],
+    codepoints,
+    fontHeight: 1000,
+    normalize: false,
+    round: 10e12,
+    descent: 0
+  });
 
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+  const css = [
+    `@font-face {`,
+    `  font-family: '${metadata.font.family}';`,
+    `  src: url('./${metadata.font.fileName}.woff2') format('woff2'),`,
+    `       url('./${metadata.font.fileName}.woff') format('woff');`,
+    `  font-weight: normal;`,
+    `  font-style: normal;`,
+    `  font-display: block;`,
+    `}`,
+    ``
+  ];
+
+  for (const glyph of glyphs) {
+    const content = `\\${glyph.codepoint.toString(16)}`;
+    for (const className of glyph.aliases) {
+      css.push(`${aliasSelector(className)} { font-family: '${metadata.font.family}' !important; font-style: normal; font-weight: normal; speak: never; font-variant: normal; text-transform: none; line-height: 1; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; content: '${content}'; }`);
+    }
+  }
+  await writeFile(path.join(distDir, `${metadata.font.fileName}.css`), `${css.join('\n')}\n`, 'utf8');
+
+  const { $schema: _schemaReference, ...publishableMetadata } = metadata;
+  const outputMetadata = {
+    ...publishableMetadata,
+    icons: Object.fromEntries(Object.entries(metadata.icons).map(([name, icon]) => [
+      name,
+      {
+        ...icon,
+        variants: Object.fromEntries(Object.entries(icon.variants).map(([variantName, variant]) => [
+          variantName,
+          { ...variant, codepoint: `U+${variant.codepoint.toUpperCase()}` }
+        ]))
+      }
+    ]))
+  };
+  await writeFile(path.join(distDir, 'icons.json'), `${JSON.stringify(outputMetadata, null, 2)}\n`, 'utf8');
+  await copyFile(path.join(root, 'LICENSE'), path.join(distDir, 'LICENSE')).catch(() => {});
+  console.log(`Built ${glyphs.length} glyphs into dist/`);
+} finally {
+  await rm(tempDir, { recursive: true, force: true });
 }
-
-[class^="igi-"]::before,
-[class*=" igi-"]::before {
-  font-family: "${FONT_FAMILY}" !important;
-  font-style: normal;
-  font-weight: normal;
-  display: inline-block;
-  line-height: 1;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-${iconClasses}
-`.trim();
-
-    await writeFile(
-        join(DIST_DIR, `${FONT_NAME}.css`),
-        css
-    );
-
-    console.log("\n✅ Build completed successfully!");
-    console.log(`📁 Output: ${DIST_DIR}\n`);
-}
-
-build().catch(error => {
-    console.error("\n❌ Build failed:", error.message);
-    process.exit(1);
-});
