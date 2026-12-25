@@ -5,9 +5,10 @@ Icon font for Iranian brands and digital services.
 ## Install
 
 ```sh
-npm install iranian-general-icons
+pnpm i iranian-general-icons
 ```
 
+npm link: https://www.npmjs.com/package/iranian-general-icons
 ## Usage
 
 ```html
@@ -15,6 +16,40 @@ npm install iranian-general-icons
 <i class="igi-bale" aria-hidden="true"></i>
 <i class="igi-bale-bold" aria-hidden="true"></i>
 ```
+
+## Icons
+
+| Icon | Name | Classes |
+| --- | --- | --- |
+| Bale | `bale` | igi-bale, igi-bale-bold |
+| Eitaa | `eitaa` | igi-eitaa, igi-eitaa-bold |
+| iGap | `igap` | igi-igap, igi-igap-bold |
+| Rubika | `rubika` | igi-rubika, igi-rubika-bold |
+| Soroush Plus | `sorush-plus` | igi-sorush-plus, igi-sorush-plus-bold |
+| Aparat | `aparat` | igi-aparat, igi-aparat-bold |
+| Bazaar | `bazzar` | igi-bazzar, igi-bazzar-bold |
+| Digikala | `digikala` | igi-digikala, igi-digikala-bold |
+| Divar | `divar` | igi-divar, igi-divar-bold |
+| Neshan | `neshan` | igi-neshan, igi-neshan-bold |
+| Bank Maskan | `bank-maskan` | igi-bank-maskan, igi-bank-maskan-bold |
+| Bank Melat | `bank-melat` | igi-bank-melat, igi-bank-melat-bold |
+| Bank Parsian | `bank-parsian` | igi-bank-parsian, igi-bank-parsian-bold |
+| Bank Refah | `bank-refah` | igi-bank-refah, igi-bank-refah-bold |
+| Bank Saderat | `bank-saderat` | igi-bank-saderat, igi-bank-saderat-bold |
+| Bank Saman | `bank-saman` | igi-bank-saman, igi-bank-saman-bold |
+| Bank Shahr | `bank-shahr` | igi-bank-shahr, igi-bank-shahr-bold |
+| Bank Tejarat | `bank-tejarat` | igi-bank-tejarat, igi-bank-tejarat-bold |
+| Esteghlal | `fc-esteghlal` | igi-fc-esteghlal, igi-fc-esteghlal-bold |
+| Persepolis | `fc-perspolise` | igi-fc-perspolise, igi-fc-perspolise-bold |
+| Sepahan | `fc-sepahan` | igi-fc-sepahan, igi-fc-sepahan-bold |
+| Tractor | `fc-tractor` | igi-fc-tractor, igi-fc-tractor-bold |
+| Iran Khodro | `irankhodro` | igi-irankhodro, igi-irankhodro-bold |
+| Saipa | `saipa` | igi-saipa, igi-saipa-bold |
+| Snapp | `snapp` | igi-snapp, igi-snapp-bold |
+| Tapsi | `tapsi` | igi-tapsi, igi-tapsi-bold |
+| Telewebion | `telewebion` | igi-telewebion, igi-telewebion-bold |
+| Islamic Azad University | `university-azad` | igi-university-azad, igi-university-azad-bold |
+| Up | `up` | igi-up, igi-up-bold |
 
 ## Build
 

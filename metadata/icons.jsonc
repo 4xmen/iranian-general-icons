@@ -5,6 +5,7 @@
   "version": "0.1.0",
   "description": "An icon font for Iranian brands and digital services.",
   "license": "MIT",
+  "generatedBy": "OpenAI", // Build and metadata scaffold generated with OpenAI assistance.
   // Compatibility aliases imitate familiar class APIs; they are not official integrations.
   "font": {
     "family": "IranianGeneralIcons",
@@ -930,6 +931,8 @@
         "football",
         "club",
         "soccer",
+        "فوتبال",
+        "باشگاه",
         "esteghlal",
         "استقلال"
       ],
@@ -981,6 +984,8 @@
         "football",
         "club",
         "soccer",
+        "فوتبال",
+        "باشگاه",
         "persepolis",
         "perspolis",
         "پرسپولیس"
@@ -1033,6 +1038,8 @@
         "football",
         "club",
         "soccer",
+        "فوتبال",
+        "باشگاه",
         "sepahan",
         "سپاهان"
       ],
@@ -1084,6 +1091,8 @@
         "football",
         "club",
         "soccer",
+        "فوتبال",
+        "باشگاه",
         "tractor",
         "تراکتور"
       ],
