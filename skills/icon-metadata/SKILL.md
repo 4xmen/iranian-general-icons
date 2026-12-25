@@ -44,6 +44,10 @@ Examples:
 - `rubika`
 - `sorush-plus`
 - `aparat`
+- `bazzar`
+- `digikala`
+- `divar`
+- `neshan`
 - `telewebion`
 
 Native CSS classes must use:

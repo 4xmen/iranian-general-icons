@@ -5,7 +5,6 @@
   "version": "0.1.0",
   "description": "An icon font for Iranian brands and digital services.",
   "license": "MIT",
-  "generatedBy": "OpenAI", // Build and metadata scaffold generated with OpenAI assistance.
   // Compatibility aliases imitate familiar class APIs; they are not official integrations.
   "font": {
     "family": "IranianGeneralIcons",
@@ -266,6 +265,1213 @@
             ],
             "bootstrap": [
               "bi bi-sorush-plus-bold"
+            ]
+          }
+        }
+      }
+    },
+    "aparat": {
+      "label": "Aparat",
+      "category": "video",
+      "tags": [
+        "iran",
+        "video",
+        "streaming",
+        "media",
+        "آپارات",
+        "ویدیو"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "aparat.svg",
+          "codepoint": "e00b",
+          "aliases": {
+            "native": [
+              "igi-aparat"
+            ],
+            "remix": [
+              "ri-aparat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-aparat"
+            ],
+            "bootstrap": [
+              "bi bi-aparat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "aparat-bold.svg",
+          "codepoint": "e00c",
+          "aliases": {
+            "native": [
+              "igi-aparat-bold"
+            ],
+            "remix": [
+              "ri-aparat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-aparat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-aparat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bazzar": {
+      "label": "Bazaar",
+      "category": "marketplace",
+      "tags": [
+        "iran",
+        "appstore",
+        "android",
+        "marketplace",
+        "بازار",
+        "کافه بازار",
+        "اپ استور"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bazzar.svg",
+          "codepoint": "e00d",
+          "aliases": {
+            "native": [
+              "igi-bazzar"
+            ],
+            "remix": [
+              "ri-bazzar-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bazzar"
+            ],
+            "bootstrap": [
+              "bi bi-bazzar"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bazzar-bold.svg",
+          "codepoint": "e00e",
+          "aliases": {
+            "native": [
+              "igi-bazzar-bold"
+            ],
+            "remix": [
+              "ri-bazzar-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bazzar-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bazzar-bold"
+            ]
+          }
+        }
+      }
+    },
+    "digikala": {
+      "label": "Digikala",
+      "category": "shopping",
+      "tags": [
+        "iran",
+        "shopping",
+        "ecommerce",
+        "store",
+        "دیجی‌کالا",
+        "فروشگاه"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "digikala.svg",
+          "codepoint": "e00f",
+          "aliases": {
+            "native": [
+              "igi-digikala"
+            ],
+            "remix": [
+              "ri-digikala-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-digikala"
+            ],
+            "bootstrap": [
+              "bi bi-digikala"
+            ]
+          }
+        },
+        "bold": {
+          "source": "digikala-bold.svg",
+          "codepoint": "e010",
+          "aliases": {
+            "native": [
+              "igi-digikala-bold"
+            ],
+            "remix": [
+              "ri-digikala-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-digikala-bold"
+            ],
+            "bootstrap": [
+              "bi bi-digikala-bold"
+            ]
+          }
+        }
+      }
+    },
+    "divar": {
+      "label": "Divar",
+      "category": "classifieds",
+      "tags": [
+        "iran",
+        "classifieds",
+        "marketplace",
+        "buy",
+        "sell",
+        "دیوار",
+        "آگهی"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "divar.svg",
+          "codepoint": "e011",
+          "aliases": {
+            "native": [
+              "igi-divar"
+            ],
+            "remix": [
+              "ri-divar-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-divar"
+            ],
+            "bootstrap": [
+              "bi bi-divar"
+            ]
+          }
+        },
+        "bold": {
+          "source": "divar-bold.svg",
+          "codepoint": "e012",
+          "aliases": {
+            "native": [
+              "igi-divar-bold"
+            ],
+            "remix": [
+              "ri-divar-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-divar-bold"
+            ],
+            "bootstrap": [
+              "bi bi-divar-bold"
+            ]
+          }
+        }
+      }
+    },
+    "neshan": {
+      "label": "Neshan",
+      "category": "maps",
+      "tags": [
+        "iran",
+        "maps",
+        "navigation",
+        "location",
+        "نشان",
+        "نقشه"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "neshan.svg",
+          "codepoint": "e013",
+          "aliases": {
+            "native": [
+              "igi-neshan"
+            ],
+            "remix": [
+              "ri-neshan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-neshan"
+            ],
+            "bootstrap": [
+              "bi bi-neshan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "neshan-bold.svg",
+          "codepoint": "e014",
+          "aliases": {
+            "native": [
+              "igi-neshan-bold"
+            ],
+            "remix": [
+              "ri-neshan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-neshan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-neshan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-maskan": {
+      "label": "Bank Maskan",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "housing",
+        "بانک مسکن",
+        "مسکن"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-maskan.svg",
+          "codepoint": "e015",
+          "aliases": {
+            "native": [
+              "igi-bank-maskan"
+            ],
+            "remix": [
+              "ri-bank-maskan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-maskan"
+            ],
+            "bootstrap": [
+              "bi bi-bank-maskan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-maskan-bold.svg",
+          "codepoint": "e016",
+          "aliases": {
+            "native": [
+              "igi-bank-maskan-bold"
+            ],
+            "remix": [
+              "ri-bank-maskan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-maskan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-maskan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-melat": {
+      "label": "Bank Melat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک ملت"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-melat.svg",
+          "codepoint": "e017",
+          "aliases": {
+            "native": [
+              "igi-bank-melat"
+            ],
+            "remix": [
+              "ri-bank-melat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-melat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-melat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-melat-bold.svg",
+          "codepoint": "e018",
+          "aliases": {
+            "native": [
+              "igi-bank-melat-bold"
+            ],
+            "remix": [
+              "ri-bank-melat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-melat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-melat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-parsian": {
+      "label": "Bank Parsian",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک پارسیان"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-parsian.svg",
+          "codepoint": "e019",
+          "aliases": {
+            "native": [
+              "igi-bank-parsian"
+            ],
+            "remix": [
+              "ri-bank-parsian-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-parsian"
+            ],
+            "bootstrap": [
+              "bi bi-bank-parsian"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-parsian-bold.svg",
+          "codepoint": "e01a",
+          "aliases": {
+            "native": [
+              "igi-bank-parsian-bold"
+            ],
+            "remix": [
+              "ri-bank-parsian-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-parsian-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-parsian-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-refah": {
+      "label": "Bank Refah",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک رفاه",
+        "بانک رفاه کارگران"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-refah.svg",
+          "codepoint": "e01b",
+          "aliases": {
+            "native": [
+              "igi-bank-refah"
+            ],
+            "remix": [
+              "ri-bank-refah-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-refah"
+            ],
+            "bootstrap": [
+              "bi bi-bank-refah"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-refah-bold.svg",
+          "codepoint": "e01c",
+          "aliases": {
+            "native": [
+              "igi-bank-refah-bold"
+            ],
+            "remix": [
+              "ri-bank-refah-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-refah-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-refah-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-saderat": {
+      "label": "Bank Saderat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک صادرات"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-saderat.svg",
+          "codepoint": "e01d",
+          "aliases": {
+            "native": [
+              "igi-bank-saderat"
+            ],
+            "remix": [
+              "ri-bank-saderat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saderat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saderat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-saderat-bold.svg",
+          "codepoint": "e01e",
+          "aliases": {
+            "native": [
+              "igi-bank-saderat-bold"
+            ],
+            "remix": [
+              "ri-bank-saderat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saderat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saderat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-saman": {
+      "label": "Bank Saman",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک سامان"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-saman.svg",
+          "codepoint": "e01f",
+          "aliases": {
+            "native": [
+              "igi-bank-saman"
+            ],
+            "remix": [
+              "ri-bank-saman-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saman"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saman"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-saman-bold.svg",
+          "codepoint": "e020",
+          "aliases": {
+            "native": [
+              "igi-bank-saman-bold"
+            ],
+            "remix": [
+              "ri-bank-saman-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saman-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saman-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-shahr": {
+      "label": "Bank Shahr",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک شهر"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-shahr.svg",
+          "codepoint": "e021",
+          "aliases": {
+            "native": [
+              "igi-bank-shahr"
+            ],
+            "remix": [
+              "ri-bank-shahr-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-shahr"
+            ],
+            "bootstrap": [
+              "bi bi-bank-shahr"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-shahr-bold.svg",
+          "codepoint": "e022",
+          "aliases": {
+            "native": [
+              "igi-bank-shahr-bold"
+            ],
+            "remix": [
+              "ri-bank-shahr-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-shahr-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-shahr-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-tejarat": {
+      "label": "Bank Tejarat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک تجارت"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "bank-tejarat.svg",
+          "codepoint": "e023",
+          "aliases": {
+            "native": [
+              "igi-bank-tejarat"
+            ],
+            "remix": [
+              "ri-bank-tejarat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-tejarat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-tejarat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-tejarat-bold.svg",
+          "codepoint": "e024",
+          "aliases": {
+            "native": [
+              "igi-bank-tejarat-bold"
+            ],
+            "remix": [
+              "ri-bank-tejarat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-tejarat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-tejarat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-esteghlal": {
+      "label": "Esteghlal",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "esteghlal",
+        "استقلال"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "fc-esteghlal.svg",
+          "codepoint": "e025",
+          "aliases": {
+            "native": [
+              "igi-fc-esteghlal"
+            ],
+            "remix": [
+              "ri-fc-esteghlal-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-esteghlal"
+            ],
+            "bootstrap": [
+              "bi bi-fc-esteghlal"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-esteghlal-bold.svg",
+          "codepoint": "e026",
+          "aliases": {
+            "native": [
+              "igi-fc-esteghlal-bold"
+            ],
+            "remix": [
+              "ri-fc-esteghlal-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-esteghlal-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-esteghlal-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-perspolise": {
+      "label": "Persepolis",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "persepolis",
+        "perspolis",
+        "پرسپولیس"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "fc-perspolise.svg",
+          "codepoint": "e027",
+          "aliases": {
+            "native": [
+              "igi-fc-perspolise"
+            ],
+            "remix": [
+              "ri-fc-perspolise-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-perspolise"
+            ],
+            "bootstrap": [
+              "bi bi-fc-perspolise"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-perspolise-bold.svg",
+          "codepoint": "e028",
+          "aliases": {
+            "native": [
+              "igi-fc-perspolise-bold"
+            ],
+            "remix": [
+              "ri-fc-perspolise-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-perspolise-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-perspolise-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-sepahan": {
+      "label": "Sepahan",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "sepahan",
+        "سپاهان"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "fc-sepahan.svg",
+          "codepoint": "e029",
+          "aliases": {
+            "native": [
+              "igi-fc-sepahan"
+            ],
+            "remix": [
+              "ri-fc-sepahan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-sepahan"
+            ],
+            "bootstrap": [
+              "bi bi-fc-sepahan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-sepahan-bold.svg",
+          "codepoint": "e02a",
+          "aliases": {
+            "native": [
+              "igi-fc-sepahan-bold"
+            ],
+            "remix": [
+              "ri-fc-sepahan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-sepahan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-sepahan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-tractor": {
+      "label": "Tractor",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "tractor",
+        "تراکتور"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "fc-tractor.svg",
+          "codepoint": "e02b",
+          "aliases": {
+            "native": [
+              "igi-fc-tractor"
+            ],
+            "remix": [
+              "ri-fc-tractor-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-tractor"
+            ],
+            "bootstrap": [
+              "bi bi-fc-tractor"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-tractor-bold.svg",
+          "codepoint": "e02c",
+          "aliases": {
+            "native": [
+              "igi-fc-tractor-bold"
+            ],
+            "remix": [
+              "ri-fc-tractor-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-tractor-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-tractor-bold"
+            ]
+          }
+        }
+      }
+    },
+    "irankhodro": {
+      "label": "Iran Khodro",
+      "category": "automotive",
+      "tags": [
+        "iran",
+        "automotive",
+        "car",
+        "industry",
+        "ایران خودرو"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "irankhodro.svg",
+          "codepoint": "e02d",
+          "aliases": {
+            "native": [
+              "igi-irankhodro"
+            ],
+            "remix": [
+              "ri-irankhodro-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-irankhodro"
+            ],
+            "bootstrap": [
+              "bi bi-irankhodro"
+            ]
+          }
+        },
+        "bold": {
+          "source": "irankhodro-bold.svg",
+          "codepoint": "e02e",
+          "aliases": {
+            "native": [
+              "igi-irankhodro-bold"
+            ],
+            "remix": [
+              "ri-irankhodro-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-irankhodro-bold"
+            ],
+            "bootstrap": [
+              "bi bi-irankhodro-bold"
+            ]
+          }
+        }
+      }
+    },
+    "saipa": {
+      "label": "Saipa",
+      "category": "automotive",
+      "tags": [
+        "iran",
+        "automotive",
+        "car",
+        "industry",
+        "سایپا"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "saipa.svg",
+          "codepoint": "e02f",
+          "aliases": {
+            "native": [
+              "igi-saipa"
+            ],
+            "remix": [
+              "ri-saipa-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-saipa"
+            ],
+            "bootstrap": [
+              "bi bi-saipa"
+            ]
+          }
+        },
+        "bold": {
+          "source": "saipa-bold.svg",
+          "codepoint": "e030",
+          "aliases": {
+            "native": [
+              "igi-saipa-bold"
+            ],
+            "remix": [
+              "ri-saipa-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-saipa-bold"
+            ],
+            "bootstrap": [
+              "bi bi-saipa-bold"
+            ]
+          }
+        }
+      }
+    },
+    "snapp": {
+      "label": "Snapp",
+      "category": "transport",
+      "tags": [
+        "iran",
+        "ride",
+        "taxi",
+        "transport",
+        "اسنپ"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "snapp.svg",
+          "codepoint": "e031",
+          "aliases": {
+            "native": [
+              "igi-snapp"
+            ],
+            "remix": [
+              "ri-snapp-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-snapp"
+            ],
+            "bootstrap": [
+              "bi bi-snapp"
+            ]
+          }
+        },
+        "bold": {
+          "source": "snapp-bold.svg",
+          "codepoint": "e032",
+          "aliases": {
+            "native": [
+              "igi-snapp-bold"
+            ],
+            "remix": [
+              "ri-snapp-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-snapp-bold"
+            ],
+            "bootstrap": [
+              "bi bi-snapp-bold"
+            ]
+          }
+        }
+      }
+    },
+    "tapsi": {
+      "label": "Tapsi",
+      "category": "transport",
+      "tags": [
+        "iran",
+        "ride",
+        "taxi",
+        "transport",
+        "تپسی"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "tapsi.svg",
+          "codepoint": "e033",
+          "aliases": {
+            "native": [
+              "igi-tapsi"
+            ],
+            "remix": [
+              "ri-tapsi-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-tapsi"
+            ],
+            "bootstrap": [
+              "bi bi-tapsi"
+            ]
+          }
+        },
+        "bold": {
+          "source": "tapsi-bold.svg",
+          "codepoint": "e034",
+          "aliases": {
+            "native": [
+              "igi-tapsi-bold"
+            ],
+            "remix": [
+              "ri-tapsi-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-tapsi-bold"
+            ],
+            "bootstrap": [
+              "bi bi-tapsi-bold"
+            ]
+          }
+        }
+      }
+    },
+    "telewebion": {
+      "label": "Telewebion",
+      "category": "video",
+      "tags": [
+        "iran",
+        "video",
+        "streaming",
+        "media",
+        "تلوبیون"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "telewebion.svg",
+          "codepoint": "e035",
+          "aliases": {
+            "native": [
+              "igi-telewebion"
+            ],
+            "remix": [
+              "ri-telewebion-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-telewebion"
+            ],
+            "bootstrap": [
+              "bi bi-telewebion"
+            ]
+          }
+        },
+        "bold": {
+          "source": "telewebion-bold.svg",
+          "codepoint": "e036",
+          "aliases": {
+            "native": [
+              "igi-telewebion-bold"
+            ],
+            "remix": [
+              "ri-telewebion-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-telewebion-bold"
+            ],
+            "bootstrap": [
+              "bi bi-telewebion-bold"
+            ]
+          }
+        }
+      }
+    },
+    "university-azad": {
+      "label": "Islamic Azad University",
+      "category": "education",
+      "tags": [
+        "iran",
+        "university",
+        "education",
+        "دانشگاه آزاد",
+        "آزاد"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "university-azad.svg",
+          "codepoint": "e037",
+          "aliases": {
+            "native": [
+              "igi-university-azad"
+            ],
+            "remix": [
+              "ri-university-azad-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-university-azad"
+            ],
+            "bootstrap": [
+              "bi bi-university-azad"
+            ]
+          }
+        },
+        "bold": {
+          "source": "university-azad-bold.svg",
+          "codepoint": "e038",
+          "aliases": {
+            "native": [
+              "igi-university-azad-bold"
+            ],
+            "remix": [
+              "ri-university-azad-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-university-azad-bold"
+            ],
+            "bootstrap": [
+              "bi bi-university-azad-bold"
+            ]
+          }
+        }
+      }
+    },
+    "up": {
+      "label": "Up",
+      "category": "payment",
+      "tags": [
+        "iran",
+        "payment",
+        "wallet",
+        "finance",
+        "آپ"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "up.svg",
+          "codepoint": "e039",
+          "aliases": {
+            "native": [
+              "igi-up"
+            ],
+            "remix": [
+              "ri-up-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-up"
+            ],
+            "bootstrap": [
+              "bi bi-up"
+            ]
+          }
+        },
+        "bold": {
+          "source": "up-bold.svg",
+          "codepoint": "e03a",
+          "aliases": {
+            "native": [
+              "igi-up-bold"
+            ],
+            "remix": [
+              "ri-up-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-up-bold"
+            ],
+            "bootstrap": [
+              "bi bi-up-bold"
             ]
           }
         }

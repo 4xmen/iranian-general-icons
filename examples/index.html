@@ -83,7 +83,7 @@
 
     <div class="search">
       <input id="query" type="search" placeholder="Search… / جستجو کنید…  e.g. bale or بله" autocomplete="off">
-      <div class="hint">Matches English names, Persian names (بله، ایتا، آیگپ، روبیکا، سروش پلاس), tags and class names.</div>
+      <div class="hint">Matches English names, Persian names (بله، ایتا، آیگپ، روبیکا، سروش پلاس، آپارات، بازار، دیجی‌کالا، دیوار، نشان، آپ، بانک‌ها، فوتبال)، tags and class names.</div>
     </div>
 
     <div id="grid" class="grid" aria-live="polite"></div>
@@ -125,7 +125,7 @@
             ${item.variants.map((v) => `<i class="${v.className}" aria-hidden="true"></i>`).join('')}
             <div class="label">${item.icon.label}</div>
             <div class="persian">${persian}</div>
-            <div class="class">${item.variants.map((v) => v.className).join(' ')}</div>
+            <div class="class">${item.variants.flatMap((v) => [v.className, ...(v.aliases ?? [])]).join(' ')}</div>
           </div>
         `;
       }).join('');

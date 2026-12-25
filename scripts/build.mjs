@@ -101,7 +101,7 @@ try {
       path: preparedPath,
       multipass: true,
       plugins: [
-        { name: 'preset-default', params: { overrides: { removeViewBox: false } } },
+        { name: 'preset-default', params: { overrides: { removeViewBox: false, convertTransform: false } } },
         'removeDimensions'
       ]
     });

@@ -1,6 +1,6 @@
 {
   "name": "iranian-general-icons",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Iranian brands and services icon library",
   "type": "module",
   "files": [
@@ -30,7 +30,12 @@
     "eitaa",
     "rubika",
     "igap",
-    "sorush"
+    "sorush",
+    "aparat",
+    "bazzar",
+    "digikala",
+    "divar",
+    "neshan"
   ],
   "author": "A1Gard",
   "license": "MIT",

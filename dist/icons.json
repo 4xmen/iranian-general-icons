@@ -262,6 +262,1189 @@
           }
         }
       }
+    },
+    "aparat": {
+      "label": "Aparat",
+      "category": "video",
+      "tags": [
+        "iran",
+        "video",
+        "streaming",
+        "media",
+        "آپارات",
+        "ویدیو"
+      ],
+      "variants": {
+        "regular": {
+          "source": "aparat.svg",
+          "codepoint": "U+E00B",
+          "aliases": {
+            "native": [
+              "igi-aparat"
+            ],
+            "remix": [
+              "ri-aparat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-aparat"
+            ],
+            "bootstrap": [
+              "bi bi-aparat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "aparat-bold.svg",
+          "codepoint": "U+E00C",
+          "aliases": {
+            "native": [
+              "igi-aparat-bold"
+            ],
+            "remix": [
+              "ri-aparat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-aparat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-aparat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bazzar": {
+      "label": "Bazaar",
+      "category": "marketplace",
+      "tags": [
+        "iran",
+        "appstore",
+        "android",
+        "marketplace",
+        "بازار",
+        "کافه بازار",
+        "اپ استور"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bazzar.svg",
+          "codepoint": "U+E00D",
+          "aliases": {
+            "native": [
+              "igi-bazzar"
+            ],
+            "remix": [
+              "ri-bazzar-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bazzar"
+            ],
+            "bootstrap": [
+              "bi bi-bazzar"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bazzar-bold.svg",
+          "codepoint": "U+E00E",
+          "aliases": {
+            "native": [
+              "igi-bazzar-bold"
+            ],
+            "remix": [
+              "ri-bazzar-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bazzar-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bazzar-bold"
+            ]
+          }
+        }
+      }
+    },
+    "digikala": {
+      "label": "Digikala",
+      "category": "shopping",
+      "tags": [
+        "iran",
+        "shopping",
+        "ecommerce",
+        "store",
+        "دیجی‌کالا",
+        "فروشگاه"
+      ],
+      "variants": {
+        "regular": {
+          "source": "digikala.svg",
+          "codepoint": "U+E00F",
+          "aliases": {
+            "native": [
+              "igi-digikala"
+            ],
+            "remix": [
+              "ri-digikala-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-digikala"
+            ],
+            "bootstrap": [
+              "bi bi-digikala"
+            ]
+          }
+        },
+        "bold": {
+          "source": "digikala-bold.svg",
+          "codepoint": "U+E010",
+          "aliases": {
+            "native": [
+              "igi-digikala-bold"
+            ],
+            "remix": [
+              "ri-digikala-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-digikala-bold"
+            ],
+            "bootstrap": [
+              "bi bi-digikala-bold"
+            ]
+          }
+        }
+      }
+    },
+    "divar": {
+      "label": "Divar",
+      "category": "classifieds",
+      "tags": [
+        "iran",
+        "classifieds",
+        "marketplace",
+        "buy",
+        "sell",
+        "دیوار",
+        "آگهی"
+      ],
+      "variants": {
+        "regular": {
+          "source": "divar.svg",
+          "codepoint": "U+E011",
+          "aliases": {
+            "native": [
+              "igi-divar"
+            ],
+            "remix": [
+              "ri-divar-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-divar"
+            ],
+            "bootstrap": [
+              "bi bi-divar"
+            ]
+          }
+        },
+        "bold": {
+          "source": "divar-bold.svg",
+          "codepoint": "U+E012",
+          "aliases": {
+            "native": [
+              "igi-divar-bold"
+            ],
+            "remix": [
+              "ri-divar-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-divar-bold"
+            ],
+            "bootstrap": [
+              "bi bi-divar-bold"
+            ]
+          }
+        }
+      }
+    },
+    "neshan": {
+      "label": "Neshan",
+      "category": "maps",
+      "tags": [
+        "iran",
+        "maps",
+        "navigation",
+        "location",
+        "نشان",
+        "نقشه"
+      ],
+      "variants": {
+        "regular": {
+          "source": "neshan.svg",
+          "codepoint": "U+E013",
+          "aliases": {
+            "native": [
+              "igi-neshan"
+            ],
+            "remix": [
+              "ri-neshan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-neshan"
+            ],
+            "bootstrap": [
+              "bi bi-neshan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "neshan-bold.svg",
+          "codepoint": "U+E014",
+          "aliases": {
+            "native": [
+              "igi-neshan-bold"
+            ],
+            "remix": [
+              "ri-neshan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-neshan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-neshan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-maskan": {
+      "label": "Bank Maskan",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "housing",
+        "بانک مسکن",
+        "مسکن"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-maskan.svg",
+          "codepoint": "U+E015",
+          "aliases": {
+            "native": [
+              "igi-bank-maskan"
+            ],
+            "remix": [
+              "ri-bank-maskan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-maskan"
+            ],
+            "bootstrap": [
+              "bi bi-bank-maskan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-maskan-bold.svg",
+          "codepoint": "U+E016",
+          "aliases": {
+            "native": [
+              "igi-bank-maskan-bold"
+            ],
+            "remix": [
+              "ri-bank-maskan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-maskan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-maskan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-melat": {
+      "label": "Bank Melat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک ملت"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-melat.svg",
+          "codepoint": "U+E017",
+          "aliases": {
+            "native": [
+              "igi-bank-melat"
+            ],
+            "remix": [
+              "ri-bank-melat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-melat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-melat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-melat-bold.svg",
+          "codepoint": "U+E018",
+          "aliases": {
+            "native": [
+              "igi-bank-melat-bold"
+            ],
+            "remix": [
+              "ri-bank-melat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-melat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-melat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-parsian": {
+      "label": "Bank Parsian",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک پارسیان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-parsian.svg",
+          "codepoint": "U+E019",
+          "aliases": {
+            "native": [
+              "igi-bank-parsian"
+            ],
+            "remix": [
+              "ri-bank-parsian-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-parsian"
+            ],
+            "bootstrap": [
+              "bi bi-bank-parsian"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-parsian-bold.svg",
+          "codepoint": "U+E01A",
+          "aliases": {
+            "native": [
+              "igi-bank-parsian-bold"
+            ],
+            "remix": [
+              "ri-bank-parsian-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-parsian-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-parsian-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-refah": {
+      "label": "Bank Refah",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک رفاه",
+        "بانک رفاه کارگران"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-refah.svg",
+          "codepoint": "U+E01B",
+          "aliases": {
+            "native": [
+              "igi-bank-refah"
+            ],
+            "remix": [
+              "ri-bank-refah-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-refah"
+            ],
+            "bootstrap": [
+              "bi bi-bank-refah"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-refah-bold.svg",
+          "codepoint": "U+E01C",
+          "aliases": {
+            "native": [
+              "igi-bank-refah-bold"
+            ],
+            "remix": [
+              "ri-bank-refah-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-refah-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-refah-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-saderat": {
+      "label": "Bank Saderat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک صادرات"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-saderat.svg",
+          "codepoint": "U+E01D",
+          "aliases": {
+            "native": [
+              "igi-bank-saderat"
+            ],
+            "remix": [
+              "ri-bank-saderat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saderat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saderat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-saderat-bold.svg",
+          "codepoint": "U+E01E",
+          "aliases": {
+            "native": [
+              "igi-bank-saderat-bold"
+            ],
+            "remix": [
+              "ri-bank-saderat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saderat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saderat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-saman": {
+      "label": "Bank Saman",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک سامان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-saman.svg",
+          "codepoint": "U+E01F",
+          "aliases": {
+            "native": [
+              "igi-bank-saman"
+            ],
+            "remix": [
+              "ri-bank-saman-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saman"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saman"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-saman-bold.svg",
+          "codepoint": "U+E020",
+          "aliases": {
+            "native": [
+              "igi-bank-saman-bold"
+            ],
+            "remix": [
+              "ri-bank-saman-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-saman-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-saman-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-shahr": {
+      "label": "Bank Shahr",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک شهر"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-shahr.svg",
+          "codepoint": "U+E021",
+          "aliases": {
+            "native": [
+              "igi-bank-shahr"
+            ],
+            "remix": [
+              "ri-bank-shahr-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-shahr"
+            ],
+            "bootstrap": [
+              "bi bi-bank-shahr"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-shahr-bold.svg",
+          "codepoint": "U+E022",
+          "aliases": {
+            "native": [
+              "igi-bank-shahr-bold"
+            ],
+            "remix": [
+              "ri-bank-shahr-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-shahr-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-shahr-bold"
+            ]
+          }
+        }
+      }
+    },
+    "bank-tejarat": {
+      "label": "Bank Tejarat",
+      "category": "bank",
+      "tags": [
+        "iran",
+        "bank",
+        "finance",
+        "بانک تجارت"
+      ],
+      "variants": {
+        "regular": {
+          "source": "bank-tejarat.svg",
+          "codepoint": "U+E023",
+          "aliases": {
+            "native": [
+              "igi-bank-tejarat"
+            ],
+            "remix": [
+              "ri-bank-tejarat-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-tejarat"
+            ],
+            "bootstrap": [
+              "bi bi-bank-tejarat"
+            ]
+          }
+        },
+        "bold": {
+          "source": "bank-tejarat-bold.svg",
+          "codepoint": "U+E024",
+          "aliases": {
+            "native": [
+              "igi-bank-tejarat-bold"
+            ],
+            "remix": [
+              "ri-bank-tejarat-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-bank-tejarat-bold"
+            ],
+            "bootstrap": [
+              "bi bi-bank-tejarat-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-esteghlal": {
+      "label": "Esteghlal",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "esteghlal",
+        "استقلال"
+      ],
+      "variants": {
+        "regular": {
+          "source": "fc-esteghlal.svg",
+          "codepoint": "U+E025",
+          "aliases": {
+            "native": [
+              "igi-fc-esteghlal"
+            ],
+            "remix": [
+              "ri-fc-esteghlal-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-esteghlal"
+            ],
+            "bootstrap": [
+              "bi bi-fc-esteghlal"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-esteghlal-bold.svg",
+          "codepoint": "U+E026",
+          "aliases": {
+            "native": [
+              "igi-fc-esteghlal-bold"
+            ],
+            "remix": [
+              "ri-fc-esteghlal-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-esteghlal-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-esteghlal-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-perspolise": {
+      "label": "Persepolis",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "persepolis",
+        "perspolis",
+        "پرسپولیس"
+      ],
+      "variants": {
+        "regular": {
+          "source": "fc-perspolise.svg",
+          "codepoint": "U+E027",
+          "aliases": {
+            "native": [
+              "igi-fc-perspolise"
+            ],
+            "remix": [
+              "ri-fc-perspolise-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-perspolise"
+            ],
+            "bootstrap": [
+              "bi bi-fc-perspolise"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-perspolise-bold.svg",
+          "codepoint": "U+E028",
+          "aliases": {
+            "native": [
+              "igi-fc-perspolise-bold"
+            ],
+            "remix": [
+              "ri-fc-perspolise-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-perspolise-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-perspolise-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-sepahan": {
+      "label": "Sepahan",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "sepahan",
+        "سپاهان"
+      ],
+      "variants": {
+        "regular": {
+          "source": "fc-sepahan.svg",
+          "codepoint": "U+E029",
+          "aliases": {
+            "native": [
+              "igi-fc-sepahan"
+            ],
+            "remix": [
+              "ri-fc-sepahan-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-sepahan"
+            ],
+            "bootstrap": [
+              "bi bi-fc-sepahan"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-sepahan-bold.svg",
+          "codepoint": "U+E02A",
+          "aliases": {
+            "native": [
+              "igi-fc-sepahan-bold"
+            ],
+            "remix": [
+              "ri-fc-sepahan-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-sepahan-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-sepahan-bold"
+            ]
+          }
+        }
+      }
+    },
+    "fc-tractor": {
+      "label": "Tractor",
+      "category": "sports",
+      "tags": [
+        "iran",
+        "football",
+        "club",
+        "soccer",
+        "tractor",
+        "تراکتور"
+      ],
+      "variants": {
+        "regular": {
+          "source": "fc-tractor.svg",
+          "codepoint": "U+E02B",
+          "aliases": {
+            "native": [
+              "igi-fc-tractor"
+            ],
+            "remix": [
+              "ri-fc-tractor-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-tractor"
+            ],
+            "bootstrap": [
+              "bi bi-fc-tractor"
+            ]
+          }
+        },
+        "bold": {
+          "source": "fc-tractor-bold.svg",
+          "codepoint": "U+E02C",
+          "aliases": {
+            "native": [
+              "igi-fc-tractor-bold"
+            ],
+            "remix": [
+              "ri-fc-tractor-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-fc-tractor-bold"
+            ],
+            "bootstrap": [
+              "bi bi-fc-tractor-bold"
+            ]
+          }
+        }
+      }
+    },
+    "irankhodro": {
+      "label": "Iran Khodro",
+      "category": "automotive",
+      "tags": [
+        "iran",
+        "automotive",
+        "car",
+        "industry",
+        "ایران خودرو"
+      ],
+      "variants": {
+        "regular": {
+          "source": "irankhodro.svg",
+          "codepoint": "U+E02D",
+          "aliases": {
+            "native": [
+              "igi-irankhodro"
+            ],
+            "remix": [
+              "ri-irankhodro-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-irankhodro"
+            ],
+            "bootstrap": [
+              "bi bi-irankhodro"
+            ]
+          }
+        },
+        "bold": {
+          "source": "irankhodro-bold.svg",
+          "codepoint": "U+E02E",
+          "aliases": {
+            "native": [
+              "igi-irankhodro-bold"
+            ],
+            "remix": [
+              "ri-irankhodro-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-irankhodro-bold"
+            ],
+            "bootstrap": [
+              "bi bi-irankhodro-bold"
+            ]
+          }
+        }
+      }
+    },
+    "saipa": {
+      "label": "Saipa",
+      "category": "automotive",
+      "tags": [
+        "iran",
+        "automotive",
+        "car",
+        "industry",
+        "سایپا"
+      ],
+      "variants": {
+        "regular": {
+          "source": "saipa.svg",
+          "codepoint": "U+E02F",
+          "aliases": {
+            "native": [
+              "igi-saipa"
+            ],
+            "remix": [
+              "ri-saipa-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-saipa"
+            ],
+            "bootstrap": [
+              "bi bi-saipa"
+            ]
+          }
+        },
+        "bold": {
+          "source": "saipa-bold.svg",
+          "codepoint": "U+E030",
+          "aliases": {
+            "native": [
+              "igi-saipa-bold"
+            ],
+            "remix": [
+              "ri-saipa-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-saipa-bold"
+            ],
+            "bootstrap": [
+              "bi bi-saipa-bold"
+            ]
+          }
+        }
+      }
+    },
+    "snapp": {
+      "label": "Snapp",
+      "category": "transport",
+      "tags": [
+        "iran",
+        "ride",
+        "taxi",
+        "transport",
+        "اسنپ"
+      ],
+      "variants": {
+        "regular": {
+          "source": "snapp.svg",
+          "codepoint": "U+E031",
+          "aliases": {
+            "native": [
+              "igi-snapp"
+            ],
+            "remix": [
+              "ri-snapp-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-snapp"
+            ],
+            "bootstrap": [
+              "bi bi-snapp"
+            ]
+          }
+        },
+        "bold": {
+          "source": "snapp-bold.svg",
+          "codepoint": "U+E032",
+          "aliases": {
+            "native": [
+              "igi-snapp-bold"
+            ],
+            "remix": [
+              "ri-snapp-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-snapp-bold"
+            ],
+            "bootstrap": [
+              "bi bi-snapp-bold"
+            ]
+          }
+        }
+      }
+    },
+    "tapsi": {
+      "label": "Tapsi",
+      "category": "transport",
+      "tags": [
+        "iran",
+        "ride",
+        "taxi",
+        "transport",
+        "تپسی"
+      ],
+      "variants": {
+        "regular": {
+          "source": "tapsi.svg",
+          "codepoint": "U+E033",
+          "aliases": {
+            "native": [
+              "igi-tapsi"
+            ],
+            "remix": [
+              "ri-tapsi-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-tapsi"
+            ],
+            "bootstrap": [
+              "bi bi-tapsi"
+            ]
+          }
+        },
+        "bold": {
+          "source": "tapsi-bold.svg",
+          "codepoint": "U+E034",
+          "aliases": {
+            "native": [
+              "igi-tapsi-bold"
+            ],
+            "remix": [
+              "ri-tapsi-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-tapsi-bold"
+            ],
+            "bootstrap": [
+              "bi bi-tapsi-bold"
+            ]
+          }
+        }
+      }
+    },
+    "telewebion": {
+      "label": "Telewebion",
+      "category": "video",
+      "tags": [
+        "iran",
+        "video",
+        "streaming",
+        "media",
+        "تلوبیون"
+      ],
+      "variants": {
+        "regular": {
+          "source": "telewebion.svg",
+          "codepoint": "U+E035",
+          "aliases": {
+            "native": [
+              "igi-telewebion"
+            ],
+            "remix": [
+              "ri-telewebion-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-telewebion"
+            ],
+            "bootstrap": [
+              "bi bi-telewebion"
+            ]
+          }
+        },
+        "bold": {
+          "source": "telewebion-bold.svg",
+          "codepoint": "U+E036",
+          "aliases": {
+            "native": [
+              "igi-telewebion-bold"
+            ],
+            "remix": [
+              "ri-telewebion-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-telewebion-bold"
+            ],
+            "bootstrap": [
+              "bi bi-telewebion-bold"
+            ]
+          }
+        }
+      }
+    },
+    "university-azad": {
+      "label": "Islamic Azad University",
+      "category": "education",
+      "tags": [
+        "iran",
+        "university",
+        "education",
+        "دانشگاه آزاد",
+        "آزاد"
+      ],
+      "variants": {
+        "regular": {
+          "source": "university-azad.svg",
+          "codepoint": "U+E037",
+          "aliases": {
+            "native": [
+              "igi-university-azad"
+            ],
+            "remix": [
+              "ri-university-azad-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-university-azad"
+            ],
+            "bootstrap": [
+              "bi bi-university-azad"
+            ]
+          }
+        },
+        "bold": {
+          "source": "university-azad-bold.svg",
+          "codepoint": "U+E038",
+          "aliases": {
+            "native": [
+              "igi-university-azad-bold"
+            ],
+            "remix": [
+              "ri-university-azad-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-university-azad-bold"
+            ],
+            "bootstrap": [
+              "bi bi-university-azad-bold"
+            ]
+          }
+        }
+      }
+    },
+    "up": {
+      "label": "Up",
+      "category": "payment",
+      "tags": [
+        "iran",
+        "payment",
+        "wallet",
+        "finance",
+        "آپ"
+      ],
+      "variants": {
+        "regular": {
+          "source": "up.svg",
+          "codepoint": "U+E039",
+          "aliases": {
+            "native": [
+              "igi-up"
+            ],
+            "remix": [
+              "ri-up-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-up"
+            ],
+            "bootstrap": [
+              "bi bi-up"
+            ]
+          }
+        },
+        "bold": {
+          "source": "up-bold.svg",
+          "codepoint": "U+E03A",
+          "aliases": {
+            "native": [
+              "igi-up-bold"
+            ],
+            "remix": [
+              "ri-up-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-up-bold"
+            ],
+            "bootstrap": [
+              "bi bi-up-bold"
+            ]
+          }
+        }
+      }
     }
   },
   "qualityGoals": [

@@ -31,7 +31,7 @@ Original SVGs are never modified. Build-time stroke conversion is performed on t
 
 ## Search example
 
-`examples/index.html` shows a search box for the icon font. It matches English and Persian names, such as `bale` and `بله`. Serve the project folder over HTTP to run it:
+`examples/index.html` shows a search box for the icon font. It matches English and Persian names, such as `bale` and `بله`, or `digikala` and `دیجی‌کالا`. Serve the project folder over HTTP to run it:
 
 ```sh
 npx serve .
@@ -82,7 +82,7 @@ npm run build
 
 ### نمونه جستجو
 
-فایل `examples/index.html` یک کادر جستجو برای فونت آیکون نشان می‌دهد. این جستجو نام‌های انگلیسی و فارسی را پیدا می‌کند؛ مثل `bale` و `بله`. برای اجرا، پوشه پروژه را روی HTTP سرو کنید:
+فایل `examples/index.html` یک کادر جستجو برای فونت آیکون نشان می‌دهد. این جستجو نام‌های انگلیسی و فارسی را پیدا می‌کند؛ مثل `bale` و `بله` یا `digikala` و `دیجی‌کالا`. برای اجرا، پوشه پروژه را روی HTTP سرو کنید:
 
 ```sh
 npx serve .
