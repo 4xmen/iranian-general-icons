@@ -120,10 +120,10 @@ try {
     fontTypes: ['woff2', 'woff', 'ttf'],
     assetTypes: [],
     codepoints,
-    fontHeight: 1000,
+    fontHeight: 1200,
     normalize: false,
     round: 10e12,
-    descent: 0
+    descent: 180
   });
 
   const css = [
