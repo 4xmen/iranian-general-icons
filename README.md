@@ -19,37 +19,41 @@ npm link: https://www.npmjs.com/package/iranian-general-icons
 
 ## Icons
 
-| Icon | Name | Classes |
-| --- | --- | --- |
-| Bale | `bale` | igi-bale, igi-bale-bold |
-| Eitaa | `eitaa` | igi-eitaa, igi-eitaa-bold |
-| iGap | `igap` | igi-igap, igi-igap-bold |
-| Rubika | `rubika` | igi-rubika, igi-rubika-bold |
-| Soroush Plus | `sorush-plus` | igi-sorush-plus, igi-sorush-plus-bold |
-| Aparat | `aparat` | igi-aparat, igi-aparat-bold |
-| Bazaar | `bazzar` | igi-bazzar, igi-bazzar-bold |
-| Digikala | `digikala` | igi-digikala, igi-digikala-bold |
-| Divar | `divar` | igi-divar, igi-divar-bold |
-| Neshan | `neshan` | igi-neshan, igi-neshan-bold |
-| Bank Maskan | `bank-maskan` | igi-bank-maskan, igi-bank-maskan-bold |
-| Bank Melat | `bank-melat` | igi-bank-melat, igi-bank-melat-bold |
-| Bank Parsian | `bank-parsian` | igi-bank-parsian, igi-bank-parsian-bold |
-| Bank Refah | `bank-refah` | igi-bank-refah, igi-bank-refah-bold |
-| Bank Saderat | `bank-saderat` | igi-bank-saderat, igi-bank-saderat-bold |
-| Bank Saman | `bank-saman` | igi-bank-saman, igi-bank-saman-bold |
-| Bank Shahr | `bank-shahr` | igi-bank-shahr, igi-bank-shahr-bold |
-| Bank Tejarat | `bank-tejarat` | igi-bank-tejarat, igi-bank-tejarat-bold |
-| Esteghlal | `fc-esteghlal` | igi-fc-esteghlal, igi-fc-esteghlal-bold |
-| Persepolis | `fc-perspolise` | igi-fc-perspolise, igi-fc-perspolise-bold |
-| Sepahan | `fc-sepahan` | igi-fc-sepahan, igi-fc-sepahan-bold |
-| Tractor | `fc-tractor` | igi-fc-tractor, igi-fc-tractor-bold |
-| Iran Khodro | `irankhodro` | igi-irankhodro, igi-irankhodro-bold |
-| Saipa | `saipa` | igi-saipa, igi-saipa-bold |
-| Snapp | `snapp` | igi-snapp, igi-snapp-bold |
-| Tapsi | `tapsi` | igi-tapsi, igi-tapsi-bold |
-| Telewebion | `telewebion` | igi-telewebion, igi-telewebion-bold |
-| Islamic Azad University | `university-azad` | igi-university-azad, igi-university-azad-bold |
-| Up | `up` | igi-up, igi-up-bold |
+| Icon | Name | Classes | version |
+| --- | --- | --- |---------|
+| Bale | `bale` | igi-bale, igi-bale-bold | v1      |
+| Eitaa | `eitaa` | igi-eitaa, igi-eitaa-bold | v1      |
+| iGap | `igap` | igi-igap, igi-igap-bold | v1      |
+| Rubika | `rubika` | igi-rubika, igi-rubika-bold | v1      |
+| Soroush Plus | `sorush-plus` | igi-sorush-plus, igi-sorush-plus-bold | v1      |
+| Aparat | `aparat` | igi-aparat, igi-aparat-bold | v2      |
+| Bazaar | `bazzar` | igi-bazzar, igi-bazzar-bold | v2      |
+| Digikala | `digikala` | igi-digikala, igi-digikala-bold | v2      |
+| Divar | `divar` | igi-divar, igi-divar-bold | v2      |
+| Neshan | `neshan` | igi-neshan, igi-neshan-bold | v2      |
+| Bank Maskan | `bank-maskan` | igi-bank-maskan, igi-bank-maskan-bold | v2      |
+| Bank Melat | `bank-melat` | igi-bank-melat, igi-bank-melat-bold | v2      |
+| Bank Parsian | `bank-parsian` | igi-bank-parsian, igi-bank-parsian-bold | v2      |
+| Bank Refah | `bank-refah` | igi-bank-refah, igi-bank-refah-bold | v2      |
+| Bank Saderat | `bank-saderat` | igi-bank-saderat, igi-bank-saderat-bold | v2      |
+| Bank Saman | `bank-saman` | igi-bank-saman, igi-bank-saman-bold | v2      |
+| Bank Shahr | `bank-shahr` | igi-bank-shahr, igi-bank-shahr-bold | v2      |
+| Bank Tejarat | `bank-tejarat` | igi-bank-tejarat, igi-bank-tejarat-bold | v2      |
+| Esteghlal | `fc-esteghlal` | igi-fc-esteghlal, igi-fc-esteghlal-bold | v2      |
+| Persepolis | `fc-perspolise` | igi-fc-perspolise, igi-fc-perspolise-bold | v2      |
+| Sepahan | `fc-sepahan` | igi-fc-sepahan, igi-fc-sepahan-bold | v2      |
+| Tractor | `fc-tractor` | igi-fc-tractor, igi-fc-tractor-bold | v2      |
+| Iran Khodro | `irankhodro` | igi-irankhodro, igi-irankhodro-bold | v2      |
+| Saipa | `saipa` | igi-saipa, igi-saipa-bold | v2      |
+| Snapp | `snapp` | igi-snapp, igi-snapp-bold | v2      |
+| Tapsi | `tapsi` | igi-tapsi, igi-tapsi-bold | v2      |
+| Telewebion | `telewebion` | igi-telewebion, igi-telewebion-bold | v2      |
+| Islamic Azad University | `university-azad` | igi-university-azad, igi-university-azad-bold | v2      |
+| Up | `up` | igi-up, igi-up-bold | v2      |
+| Avandora | `avandora` | igi-avandora, igi-avandora-bold | v2.1    |
+| Police-e-Man | `police-e-man` | igi-police-e-man, igi-police-e-man-bold |v2.1    |
+| Shad | `shad` | igi-shad, igi-shad-bold |v2.1    |
+| Virasty | `virasty` | igi-virasty, igi-virasty-bold |v2.1    |
 
 ## Build
 

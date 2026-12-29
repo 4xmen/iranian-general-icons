@@ -48,6 +48,10 @@ Examples:
 - `digikala`
 - `divar`
 - `neshan`
+- `avandora`
+- `police-e-man`
+- `shad`
+- `virasty`
 - `telewebion`
 
 Native CSS classes must use:

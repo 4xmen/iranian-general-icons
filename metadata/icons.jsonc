@@ -15,6 +15,60 @@
     "cssPrefix": "igi"
   },
   "icons": {
+    "avandora": {
+      "label": "Avandora",
+      "category": "shopping",
+      "tags": [
+        "iran",
+        "shopping",
+        "store",
+        "ecommerce",
+        "shop",
+        "system",
+        "آوندورا",
+        "فروشگاه",
+        "سیستم فروشگاهی"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "avandora.svg",
+          "codepoint": "e03b",
+          "aliases": {
+            "native": [
+              "igi-avandora"
+            ],
+            "remix": [
+              "ri-avandora-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-avandora"
+            ],
+            "bootstrap": [
+              "bi bi-avandora"
+            ]
+          }
+        },
+        "bold": {
+          "source": "avandora-bold.svg",
+          "codepoint": "e03c",
+          "aliases": {
+            "native": [
+              "igi-avandora-bold"
+            ],
+            "remix": [
+              "ri-avandora-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-avandora-bold"
+            ],
+            "bootstrap": [
+              "bi bi-avandora-bold"
+            ]
+          }
+        }
+      }
+    },
     "bale": {
       "label": "Bale",
       "category": "messenger",
@@ -1481,6 +1535,172 @@
             ],
             "bootstrap": [
               "bi bi-up-bold"
+            ]
+          }
+        }
+      }
+    },
+    "police-e-man": {
+      "label": "Police-e-Man",
+      "category": "government",
+      "tags": [
+        "iran",
+        "police",
+        "dashboard",
+        "civilian",
+        "government",
+        "public",
+        "service",
+        "پلیسِ من",
+        "پلیس",
+        "داشبورد",
+        "شهروند"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "police-e-man.svg",
+          "codepoint": "e03d",
+          "aliases": {
+            "native": [
+              "igi-police-e-man"
+            ],
+            "remix": [
+              "ri-police-e-man-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-police-e-man"
+            ],
+            "bootstrap": [
+              "bi bi-police-e-man"
+            ]
+          }
+        },
+        "bold": {
+          "source": "police-e-man-bold.svg",
+          "codepoint": "e03e",
+          "aliases": {
+            "native": [
+              "igi-police-e-man-bold"
+            ],
+            "remix": [
+              "ri-police-e-man-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-police-e-man-bold"
+            ],
+            "bootstrap": [
+              "bi bi-police-e-man-bold"
+            ]
+          }
+        }
+      }
+    },
+    "shad": {
+      "label": "Shad",
+      "category": "social",
+      "tags": [
+        "iran",
+        "social",
+        "media",
+        "student",
+        "students",
+        "messenger",
+        "chat",
+        "communication",
+        "شاد",
+        "شبکه اجتماعی",
+        "دانش‌آموز",
+        "دانشجو"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "shad.svg",
+          "codepoint": "e03f",
+          "aliases": {
+            "native": [
+              "igi-shad"
+            ],
+            "remix": [
+              "ri-shad-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-shad"
+            ],
+            "bootstrap": [
+              "bi bi-shad"
+            ]
+          }
+        },
+        "bold": {
+          "source": "shad-bold.svg",
+          "codepoint": "e040",
+          "aliases": {
+            "native": [
+              "igi-shad-bold"
+            ],
+            "remix": [
+              "ri-shad-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-shad-bold"
+            ],
+            "bootstrap": [
+              "bi bi-shad-bold"
+            ]
+          }
+        }
+      }
+    },
+    "virasty": {
+      "label": "Virasty",
+      "category": "social",
+      "tags": [
+        "iran",
+        "social",
+        "microblog",
+        "twitter",
+        "communication",
+        "ویراستی",
+        "توییتر فارسی",
+        "شبکه اجتماعی"
+      ],
+      // Each variant is a separate glyph; regular/bold are not actual Remix line/fill artwork.
+      "variants": {
+        "regular": {
+          "source": "virasty.svg",
+          "codepoint": "e041",
+          "aliases": {
+            "native": [
+              "igi-virasty"
+            ],
+            "remix": [
+              "ri-virasty-line"
+            ],
+            "fontawesome": [
+              "fa-brands fa-virasty"
+            ],
+            "bootstrap": [
+              "bi bi-virasty"
+            ]
+          }
+        },
+        "bold": {
+          "source": "virasty-bold.svg",
+          "codepoint": "e042",
+          "aliases": {
+            "native": [
+              "igi-virasty-bold"
+            ],
+            "remix": [
+              "ri-virasty-fill"
+            ],
+            "fontawesome": [
+              "fa-brands fa-virasty-bold"
+            ],
+            "bootstrap": [
+              "bi bi-virasty-bold"
             ]
           }
         }
